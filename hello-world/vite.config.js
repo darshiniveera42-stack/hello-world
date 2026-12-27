@@ -1,11 +1,8 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-
-// https://vite.dev/config/
 export default defineConfig({
- 
-  base: '/hello-world/',  // Replace with your actual repo name
+  base: '/react-home/',  // Replace with your actual repo name
   plugins: [react()],
 
 })
